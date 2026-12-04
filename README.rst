@@ -2,7 +2,7 @@
 LDAP-Adressbuchexport
 =====================
 
-Exportiert das Netresearch Genesis-World-LDAP-Adressbuch
+Exportiert das Lufox Genesis-World-LDAP-Adressbuch
 in HTML-Dateien, die von der Suche indiziert werden können.
 
 Ablauf
